@@ -7,3 +7,6 @@ On this wiki-page we will update everything we find regarding the research for d
 
 * [Minimax Algorithm implementation in Java explained](https://www.baeldung.com/java-minimax-algorithm)
 
+* [Its a chess AI but it explains minimax](https://medium.freecodecamp.org/simple-chess-ai-step-by-step-1d55a9266977)
+
+* [a good video explaining minimax](https://www.youtube.com/watch?v=DZfv0YgLJ2Q)
