@@ -1,0 +1,1 @@
+http://www.othello.nl/content/guides/comteguide/strategy.html
