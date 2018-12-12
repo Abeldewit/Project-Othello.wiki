@@ -10,6 +10,7 @@ On this wiki-page we will update everything we find regarding the research for d
 * [Othello Evaluation Function](http://www.othello.nl/content/guides/comteguide/strategy.html)
 
 * [Paper on AI with Othello](http://mkorman.org/othello.pdf) (link is dead 👎 )
+* [Archive on paper above 💯 ](https://web.archive.org/web/20100327045839/http://www.mkorman.org:80/othello.pdf)
 
 * [Minimax Algorithm implementation in Java explained](https://www.baeldung.com/java-minimax-algorithm)
 
