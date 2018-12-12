@@ -1,5 +1,5 @@
 # Othello Strategy
-## Things to keep in mind to win othello based on [this]() website
+## Things to keep in mind to win othello based on [this](http://www.ultraboardgames.com/othello/tips.php) website
 
 1. Corners
 Discs played in the corners can't be flipped. If you can't take a corner, you can reduce its effectiveness by taking the squares adjacent to it. If your opponent places his piece in the spot that is directly adjacent and diagonal to the corner and it's in the beginning or middle of the game, all you need is for any piece in that diagonal line to be your color for you to jump onto the corner. The effectiveness of a corner can, however, be diminished by the opponent's maneuvering a solid defense in against it. While a corner is undoubtedly a strong position, it is not necessarily true that gaining one or more corners assures winning the game. The squares directly adjoining the corners are also important. By taking these positions, it is possible to defeat the strength of the corners.
