@@ -5,6 +5,8 @@ On this wiki-page we will update everything we find regarding the research for d
 
 * [Othello Strategy](http://www.ultraboardgames.com/othello/tips.php)
 
+* [Evaluation Functions](https://kartikkukreja.wordpress.com/2013/03/30/heuristic-function-for-reversiothello/)
+
 * [Paper on AI with Othello](http://mkorman.org/othello.pdf) (link is dead 👎 )
 
 * [Minimax Algorithm implementation in Java explained](https://www.baeldung.com/java-minimax-algorithm)
