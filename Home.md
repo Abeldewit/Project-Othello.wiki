@@ -3,6 +3,8 @@ On this wiki-page we will update everything we find regarding the research for d
 
 ## Links to sources
 
+* [Othello Strategy](http://www.ultraboardgames.com/othello/tips.php)
+
 * [Paper on AI with Othello](http://mkorman.org/othello.pdf)
 
 * [Minimax Algorithm implementation in Java explained](https://www.baeldung.com/java-minimax-algorithm)
